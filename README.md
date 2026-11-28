@@ -23,3 +23,17 @@ flowchart LR
     F --> G
     C --> A
     G --> A
+
+🛠️ Stack Tecnológico
+Backend: Node.js (22.x en hosting productivo) y Python (FastAPI en iteraciones/microservicios)
+
+IA: Google Gemini API (vertexai: false, estrategia de fallback de modelos)
+
+Integración Web: Widget JavaScript (#snaChatWidget), REST / JSON, control de CORS y timeouts
+
+Despliegue y Entorno: Hostinger, Git / GitHub, entornos locales de prueba
+
+📌 Rol desempeñado
+Análisis Funcional: Definición de flujos conversacionales (preset vs. consulta abierta), criterios de fallback y manejo de estados de error/espera.
+
+Backend & AI Automation: Implementación de endpoints, integración con Gemini API, control de timeouts y validación de respuestas.
