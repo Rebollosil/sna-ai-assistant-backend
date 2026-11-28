@@ -1,0 +1,14 @@
+# Variables de entorno reales (nunca subir al repositorio)
+.env
+.env.local
+.env.production
+
+# Dependencias y logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Entornos locales / temporales
+.DS_Store
+__pycache__/
+venv/
